@@ -65,7 +65,9 @@ def _read(path: Path) -> dict[str, Any]:
 
 
 def _fetch() -> dict[str, Any]:
-    with urllib.request.urlopen(CANONICAL_URL, timeout=30) as response:
+    # The site refuses Python's default client name.
+    request = urllib.request.Request(CANONICAL_URL, headers={"User-Agent": "pisama-n8n-ci"})
+    with urllib.request.urlopen(request, timeout=30) as response:
         return json.load(response)
 
 
