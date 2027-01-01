@@ -4,9 +4,8 @@
 
 > **Retired.** Pisama no longer develops this self-hosted server. The code stays
 > here to read and run under its license, without updates, security fixes or
-> support. To send n8n runs to Pisama, use the
-> [`n8n-nodes-pisama`](https://www.npmjs.com/package/n8n-nodes-pisama) community
-> node with a Pisama account.
+> support. Servers already running keep working with the
+> [`n8n-nodes-pisama`](https://www.npmjs.com/package/n8n-nodes-pisama) community node.
 
 Failure detection and deterministic repairs for n8n workflows. The fair-code,
 self-hostable product includes detection plus guarded input and error-route repairs.
