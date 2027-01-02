@@ -6,7 +6,8 @@
     "Align the product promise and capability names, not identical runtime inventories.",
     "Keep local heuristic detection, evidence-backed diagnosis, and runtime-appropriate deterministic repairs available without a managed plan.",
     "Keep model-generated fixes, advanced detection, managed operations, and team governance inside Pisama-managed services or commercial agreements.",
-    "Let quotas and runtime-specific features differ when their cost structures and operator workflows differ."
+    "Let quotas and runtime-specific features differ when their cost structures and operator workflows differ.",
+    "State availability independently from implemented capability; code in the repository is not proof of a self-serve offer."
   ],
   "terms": {
     "open_source": {
@@ -63,14 +64,15 @@
     {
       "id": "main_local",
       "family": "main",
-      "name": "Pisama local SDKs",
+      "name": "Pisama local tools",
       "category": "open_source",
       "license": "MIT for the core SDKs; optional packages declare their own license",
-      "deployment": "Your Python or TypeScript process",
+      "deployment": "Your Python process or TypeScript CLI",
       "data_location": "Your environment",
+      "availability": "Public packages; no hosted account required",
       "capabilities": {
-        "local_heuristic_detection": "32 local heuristic detectors",
-        "evidence_backed_diagnosis": "Included",
+        "local_heuristic_detection": "Python SDK analysis; TypeScript local detectors and CLI",
+        "evidence_backed_diagnosis": "Included in Python and TypeScript local tooling",
         "deterministic_repairs": "Local repair primitives",
         "model_generated_fixes": "Not included",
         "advanced_detection": "Not included",
@@ -82,12 +84,14 @@
         "hosted_healing_actions_per_month": null
       },
       "runtime_specific": [
-        "Python and TypeScript SDKs",
-        "CLI and CI failure gates",
+        "Python SDK local trace analysis",
+        "TypeScript local detectors and CLI",
+        "The published @pisama/sdk hosted exporter is unavailable; use authenticated OTLP for hosted ingestion",
+        "Local CLI and CI failure gates",
         "Local MCP workflows",
         "Framework adapters"
       ],
-      "upgrade": "Add Pisama Cloud for managed history, model-generated fixes, advanced detection, and audit visibility."
+      "upgrade": "Request a founder-led Cloud evaluation to scope managed history, model-generated fixes, advanced detection, and audit visibility."
     },
     {
       "id": "n8n_self_hosted",
@@ -97,6 +101,7 @@
       "license": "Pisama Sustainable Use License",
       "deployment": "Your infrastructure",
       "data_location": "Your environment",
+      "availability": "Public package; self-hosted setup required",
       "capabilities": {
         "local_heuristic_detection": "Evidence-gated workflow and execution detectors",
         "evidence_backed_diagnosis": "Included",
@@ -116,46 +121,48 @@
         "SQLite by default",
         "Live execution stream"
       ],
-      "upgrade": "Add Pisama for n8n Cloud for managed operation and Pro for model-generated fixes."
+      "upgrade": "Request a founder-led n8n Cloud evaluation for managed operation or model-generated fixes."
     },
     {
       "id": "main_cloud_free",
       "family": "main",
-      "name": "Pisama Cloud Free",
+      "name": "Pisama Cloud preview",
       "category": "hosted_service",
       "license": "Hosted service terms",
       "deployment": "Pisama Cloud",
       "data_location": "Pisama-managed",
+      "availability": "Founder-led preview only; no verified public self-serve signup",
       "capabilities": {
-        "local_heuristic_detection": "Core production heuristics",
+        "local_heuristic_detection": "Configured rule, ML, and LLM-escalation inventory; readiness varies by detector",
         "evidence_backed_diagnosis": "Included",
         "deterministic_repairs": "Included where supported",
         "model_generated_fixes": "Not included",
-        "advanced_detection": "Not included",
+        "advanced_detection": "Included",
         "managed_operations": "Included",
         "team_governance": "Not included"
       },
       "allowances": {
-        "hosted_events_per_month": 5000,
-        "hosted_healing_actions_per_month": 10,
-        "projects": 1,
-        "retention_days": 7
+        "hosted_events_per_month": 50000,
+        "hosted_healing_actions_per_month": 25,
+        "projects": "Unlimited",
+        "retention_days": 14
       },
       "runtime_specific": [
         "Hosted ingestion API",
         "Browser dashboard",
         "Managed trace history"
       ],
-      "upgrade": "Indie adds the safety pack, Pro adds ML detection, Team adds advanced evaluations and governance, and Enterprise adds custom deployment terms."
+      "upgrade": "Scope additional detection, evaluation, governance, and deployment requirements in a founder-led agreement."
     },
     {
       "id": "n8n_cloud_free",
       "family": "n8n",
-      "name": "Pisama for n8n Cloud Free",
+      "name": "Pisama for n8n Cloud preview",
       "category": "hosted_service",
       "license": "Hosted service terms",
       "deployment": "Pisama Cloud",
       "data_location": "Pisama-managed",
+      "availability": "Founder-led preview only; no verified public self-serve signup",
       "capabilities": {
         "local_heuristic_detection": "Evidence-gated workflow and execution detectors",
         "evidence_backed_diagnosis": "Included",
@@ -174,24 +181,25 @@
         "Managed dashboard",
         "Managed polling and ingestion"
       ],
-      "upgrade": "Pro adds five n8n connections and 200 model-generated fix generations per month."
+      "upgrade": "Scope additional n8n connections and model-generated fixes in a founder-led agreement."
     },
     {
       "id": "main_paid_cloud",
       "family": "main",
-      "name": "Pisama paid Cloud",
+      "name": "Pisama Cloud contract",
       "category": "hosted_service",
       "license": "Commercial service terms",
       "deployment": "Pisama Cloud or an Enterprise deployment",
       "data_location": "Pisama-managed or contract-specific",
+      "availability": "Founder-led contract only; no verified public checkout",
       "capabilities": {
         "local_heuristic_detection": "Included",
         "evidence_backed_diagnosis": "Included",
         "deterministic_repairs": "Included where supported",
-        "model_generated_fixes": "Included by plan",
-        "advanced_detection": "Safety, ML, advanced evaluation, and custom tiers by plan",
+        "model_generated_fixes": "Contract-specific",
+        "advanced_detection": "Contract-specific safety, ML, advanced evaluation, or custom tiers",
         "managed_operations": "Included",
-        "team_governance": "Team and Enterprise"
+        "team_governance": "Contract-specific"
       },
       "allowances": {
         "hosted_events_per_month": "Plan-specific",
@@ -205,21 +213,22 @@
         "Tenant audit visibility",
         "Enterprise deployment options"
       ],
-      "upgrade": "Choose Indie, Pro, Team, or Enterprise based on detection tier, capacity, and governance needs."
+      "upgrade": "Define detection tiers, capacity, governance, and deployment terms in the evaluation contract."
     },
     {
       "id": "n8n_pro",
       "family": "n8n",
-      "name": "Pisama for n8n Pro",
+      "name": "Pisama for n8n contract",
       "category": "hosted_service",
       "license": "Commercial service terms",
       "deployment": "Pisama Cloud",
       "data_location": "Pisama-managed",
+      "availability": "Founder-led contract only; no verified public checkout",
       "capabilities": {
         "local_heuristic_detection": "Included",
         "evidence_backed_diagnosis": "Included",
         "deterministic_repairs": "Included",
-        "model_generated_fixes": "200 generations per month",
+        "model_generated_fixes": "Reference allowance: 200 generations per month; contract-specific",
         "advanced_detection": "Runtime-specific additions as released",
         "managed_operations": "Included",
         "team_governance": "Not included"
